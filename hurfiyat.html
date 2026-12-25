@@ -31,7 +31,7 @@
  </style>
 </head>
 <body>
- <h2>Fabrika Güncel Hurda Demir Fiyatları (24.12.2026 16:30)</h2>
+ <h2>Fabrika Güncel Hurda Demir Fiyatları (25.12.2026 08:01)</h2>
  <div class='table-container'>
  <table>
  <tr>
@@ -54,7 +54,7 @@
  <td colspan='3' class='fab-border'>23.12.2026</td>
  <td colspan='3' class='fab-border'>25.11.2026</td>
  <td colspan='3' class='fab-border'>25.11.2026</td>
- <td colspan='3' class='fab-border'>22.12.2026</td>
+ <td colspan='3' class='today-cell fab-border'>25.12.2026 (BUGÜN)</td>
  <td colspan='3' class='fab-border'>19.12.2026</td>
  <td colspan='3' class='fab-border'>25.11.2026</td>
  </tr>
@@ -113,8 +113,8 @@
  <td class='price-text' data-tl='19600'>19.600</td>
  <td class='pos fab-border change-text' data-change-tl='500'>+500</td>
  <td>DKP</td>
- <td class='price-text' data-tl='21000'>21.000</td>
- <td class='neutral fab-border change-text' data-change-tl='0'>0</td>
+ <td class='price-text' data-tl='20500'>20.500</td>
+ <td class='neg fab-border change-text' data-change-tl='-500'>-500</td>
  <td>DKP</td>
  <td class='price-text' data-tl='19100'>19.100</td>
  <td class='neg fab-border change-text' data-change-tl='-400'>-400</td>
@@ -145,8 +145,8 @@
  <td class='price-text' data-tl='19500'>19.500</td>
  <td class='pos fab-border change-text' data-change-tl='500'>+500</td>
  <td>BONUS</td>
- <td class='price-text' data-tl='19800'>19.800</td>
- <td class='neg fab-border change-text' data-change-tl='-150'>-150</td>
+ <td class='price-text' data-tl='19300'>19.300</td>
+ <td class='neg fab-border change-text' data-change-tl='-500'>-500</td>
  <td>TOP SİS</td>
  <td class='price-text' data-tl='19000'>19.000</td>
  <td class='neg fab-border change-text' data-change-tl='-400'>-400</td>
@@ -177,8 +177,8 @@
  <td class='price-text' data-tl='18700'>18.700</td>
  <td class='pos fab-border change-text' data-change-tl='200'>+200</td>
  <td>EKSTRA</td>
- <td class='price-text' data-tl='19300'>19.300</td>
- <td class='neg fab-border change-text' data-change-tl='-150'>-150</td>
+ <td class='price-text' data-tl='18800'>18.800</td>
+ <td class='neg fab-border change-text' data-change-tl='-500'>-500</td>
  <td>BONUS</td>
  <td class='price-text' data-tl='18200'>18.200</td>
  <td class='neg fab-border change-text' data-change-tl='-400'>-400</td>
@@ -209,8 +209,8 @@
  <td class='price-text' data-tl='17900'>17.900</td>
  <td class='pos fab-border change-text' data-change-tl='100'>+100</td>
  <td>1.GRUP</td>
- <td class='price-text' data-tl='18800'>18.800</td>
- <td class='neg fab-border change-text' data-change-tl='-150'>-150</td>
+ <td class='price-text' data-tl='18300'>18.300</td>
+ <td class='neg fab-border change-text' data-change-tl='-500'>-500</td>
  <td>İMALAT</td>
  <td class='price-text' data-tl='17200'>17.200</td>
  <td class='neg fab-border change-text' data-change-tl='-400'>-400</td>
@@ -350,8 +350,8 @@
  </div>
  <div class='footer-panel'>
  <div class='rates-box'>
- <div id='usd-box' class='rate-badge'>USD (Dolar): 51,6300 ₺</div>
- <div id='eur-box' class='rate-badge'>EUR (Euro): 55,2600 ₺</div>
+ <div id='usd-box' class='rate-badge'>USD (Dolar): 51,6200 ₺</div>
+ <div id='eur-box' class='rate-badge'>EUR (Euro): 55,3200 ₺</div>
  </div>
  <div class='currency-buttons'>
  <button id='btn-TL' class='curr-btn active' onclick="setCurrency('TL')">TL (₺) Göster</button>
@@ -359,8 +359,8 @@
  <button id='btn-EUR' class='curr-btn' onclick="setCurrency('EUR')">Euro (€) Çevir</button>
  </div>
  <script>
- const usdRate = 51.63;
- const eurRate = 55.26;
+ const usdRate = 51.62;
+ const eurRate = 55.32;
  function setCurrency(curr) {
  if ((curr === 'USD' && usdRate <= 0) || (curr === 'EUR' && eurRate <= 0)) {
  alert('Güncel kur bilgisi alınamadığı için dönüşüm yapılamıyor.'); return;
